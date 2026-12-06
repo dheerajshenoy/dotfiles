@@ -1,5 +1,8 @@
 local opt = lektra.opt
 
+opt.synctex.editor_command = "nvim --headless -c \"VimtexInverseSearch %l '%f'\""
+
+opt.behavior.mupdf_store_size = 512
 opt.behavior.dont_invert_images = false
 opt.menubar.show = false
 opt.command_palette.sort_by_frequency = true
@@ -43,7 +46,7 @@ opt.statusbar = {
     layout = {
         left = { "portal", "narrow", "session", "filename", "session" },
         center = { "page" },
-        right = { "progress", "mode" },
+        right = { "zoom", "progress", "mode" },
     },
 }
 
@@ -62,6 +65,7 @@ opt.behavior.keep_view = true
 opt.rendering.backend = lektra.Backend.OpenGL
 opt.annotations.glow.enabled = false
 opt.annotations.popup.comment.latex = true
+opt.rendering.antialiasing.adaptive = true
 
 opt.presentation = {
     fit_mode = lektra.FitMode.Width,
@@ -81,4 +85,12 @@ opt.picker = {
     highlight_matches = { color = 0xFF5000FF }
 }
 
+opt.links.detect_urls = true
+
 opt.minimap.enabled = false
+
+lektra.mousemap.set("synctex_jump", "Shift+LeftButton")
+
+opt.behavior.text_weight = {
+    strength = 1,
+}

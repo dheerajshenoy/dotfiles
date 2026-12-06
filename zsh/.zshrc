@@ -80,7 +80,7 @@ alias lg='lazygit'
 alias oe='nvim $(fzf)'
 alias tree='tree -a'
 alias todo='nvim ~/Gits/PhD/TODO.md'
-
+alias brewenv='eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"'
 # PACMAN ALIASES
 ## Load only if `pacman` is installed
 if command -v pacman &> /dev/null; then

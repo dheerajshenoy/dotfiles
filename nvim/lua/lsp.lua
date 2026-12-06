@@ -6,7 +6,7 @@ vim.lsp.config("*", {
 -- per-server overrides, merged with lspconfig's defaults
 vim.lsp.config("clangd", {
     cmd = { "clangd", "--background-index", "--clang-tidy",
-    "--header-insertion=never", "-j=4", "--pch-storage=memory" },
+        "--header-insertion=never", "-j=4", "--pch-storage=memory" },
 })
 
 vim.lsp.config("lua_ls", {
@@ -17,5 +17,22 @@ vim.lsp.config("pyright", {
     settings = { python = { analysis = { typeCheckingMode = "off" } } },
 })
 
+-- LaTeX LSP
+vim.lsp.config("texlab", {
+    settings = {
+        texlab = {
+            build = {
+                executable = "latexmk",
+                args = { "-pdf", "-interaction=nonstopmode", "-synctex=1", "%f" },
+                onSave = true,
+            },
+            forwardSearch = {
+                executable = "lektra",
+                args = { "--synctex-forward", "%l:1:%f", "%p" },
+            },
+        },
+    },
+})
 
-vim.lsp.enable({ "clangd", "lua_ls", "pyright" })
+
+vim.lsp.enable({ "clangd", "lua_ls", "pyright", "texlab" })
