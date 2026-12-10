@@ -34,5 +34,16 @@ vim.lsp.config("texlab", {
     },
 })
 
+vim.lsp.config("rust_analyzer", {
+    settings = {
+        cargo = { allFeatures = true },
+        checkOnSave = { command = "clippy" },
+    }
+})
 
-vim.lsp.enable({ "clangd", "lua_ls", "pyright", "texlab" })
+vim.lsp.config("typescript-language-server", {
+    cmd = { "typescript-language-server", "--stdio" },
+})
+
+
+vim.lsp.enable({ "clangd", "lua_ls", "pyright", "texlab", "rust_analyzer", "typescript-language-server" })

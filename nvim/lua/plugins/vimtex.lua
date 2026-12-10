@@ -5,6 +5,7 @@ return {
     init = function()
         vim.g.vimtex_view_method = 'general'
         vim.g.vimtex_view_general_viewer = 'lektra'
+        vim.g.vimtex_compiler_method = "latexmk"
         vim.g.vimtex_view_general_options = '--single-instance --synctex-forward=@pdf#@tex:@line:@col'
     end
 }

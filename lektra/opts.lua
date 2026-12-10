@@ -51,21 +51,20 @@ opt.statusbar = {
 }
 
 -- opt.behavior.single_instance = true
-opt.links.hover_preview = {
-    page_number = false,
-    enabled = true,
-    width = 800,
-    height = 600,
-}
+-- opt.links.hover_preview = {
+--     page_number = false,
+--     enabled = true,
+--     width = 800,
+--     height = 600,
+-- }
 
 -- opt.picker.highlight = true
 opt.laser_pointer.trail.enabled = true
 opt.behavior.keep_view = true
 
-opt.rendering.backend = lektra.Backend.OpenGL
+-- opt.rendering.backend = lektra.Backend.OpenGL
 opt.annotations.glow.enabled = false
 opt.annotations.popup.comment.latex = true
-opt.rendering.antialiasing.adaptive = true
 
 opt.presentation = {
     fit_mode = lektra.FitMode.Width,
